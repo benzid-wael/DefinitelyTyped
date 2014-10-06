@@ -29,7 +29,8 @@
     "help": "node ./_infrastructure/runner.js -h"
   },
   "dependencies": {
-    "definition-tester": "~0.0.4"
+    "definition-tester": "~0.0.4",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {}
 }
