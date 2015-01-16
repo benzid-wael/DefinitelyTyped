@@ -35,3 +35,4 @@ _infrastructure/tests/build
 node_modules
 
 .sublimets
+config.bat

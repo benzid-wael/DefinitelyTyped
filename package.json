@@ -2,7 +2,6 @@
   "private": true,
   "name": "DefinitelyTyped",
   "version": "0.0.1",
-  "private": true,
   "homepage": "https://github.com/borisyankov/DefinitelyTyped",
   "repository": {
     "type": "git",
@@ -34,6 +33,7 @@
     "help": "./node_modules/.bin/dt -h"
   },
   "dependencies": {
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "definition-tester": "0.2.0",
