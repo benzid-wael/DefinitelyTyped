@@ -33,6 +33,7 @@
     "help": "dt -h"
   },
   "dependencies": {
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "definition-tester": "0.3.0",
